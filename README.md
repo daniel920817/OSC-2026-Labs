@@ -1,6 +1,6 @@
-# OSC 2026 Lab 1 & Lab 2
+# OSC 2026 Labs
 
-NYCU Operating System Capstone 2026 的 Lab 1 與 Lab 2 實作。
+NYCU Operating System Capstone 2026 的 Lab 實作；後續完成的 Lab 會持續加入此 repo。
 
 ## 內容
 
