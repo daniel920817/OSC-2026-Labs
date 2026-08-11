@@ -1,0 +1,6 @@
+.DS_Store
+*.o
+*.elf
+/Lab1/kernel
+/Lab2/loader/kernel
+/Lab2/kernel/kernel
